@@ -1,0 +1,20 @@
+/* Selector de clase */
+.destacado { background: yellow; }
+
+/* Selector de ID */
+#principal { width: 80%; }
+
+/* Selector universal */
+* { margin: 0; padding: 0; }
+
+/* Selector descendente */
+div p { color: blue; }
+
+/* Selector de hijo directo */
+ul > li { list-style: none; }
+
+/* Selector de hermano adyacente */
+h1 + p { margin-top: 0; }
+
+/* Selector de atributo */
+input[type="text"] { border: 1px solid #ccc; }

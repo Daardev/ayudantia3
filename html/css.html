@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/estructura.html">Inicio</a></li>
+        <li><a href="/etiquetas.html">Etiquetas</a></li>
+        <li><a href="./css.html">CSS3</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>INTRODUCCIÓN A CSS</h3>
+      <section>
+        <h3>¿Qué es CSS?</h3>
+        <ul>
+          <li>CSS = Cascading Style Sheets (Hojas de Estilo en Cascada)</li>
+          <li>Lenguaje para definir la presentación de documentos HTML</li>
+          <li>Separación de contenido (HTML) y presentación (CSS)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Tres formas de aplicar CSS</h3>
+        <span>Metodo 1: CSS interno</span>
+        <pre><code>
+          &lt;style&gt;
+          h1{Elemento 1}
+          &lt;/style&gt;
+        </code></pre>
+        <span>Metodo 2: CSS externo</span>
+        <pre><code>
+          &lt;link&gt; rel="stylesheet" href="estilos.css"&gt;
+        </code></pre>
+        <span>Metodo 3: CSS en linea</span>
+        <pre><code>
+          &lt;p style="color: red;"&gt;&lt;/p&gt;
+        </code></pre>
+      </section>
+
+      <h2>SELECTORES Y ESPECIFICIDAD</h2>
+      <section>
+        <h3>Jerarquía de importancia:</h3>
+        <ul>
+          <li>!important (evitar si es posible)</li>
+          <li>Estilos en línea</li>
+          <li>Selectores por ID (#id)</li>
+          <li>Selectores por clase (.clase), atributo, pseudo-clase</li>
+          <li>Selectores de elemento, pseudo-elementos</li>
+        </ul>
+      </section>
+      <section>
+        <h3>box-model</h3>
+        <div class="caja"></div>
+        <div class="caja2"></div>
+      </section>
+
+  </main>
+
+</body>
+
+</html>

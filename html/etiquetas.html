@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+  <title>Etiquetas HTML5</title>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="/estructura.html">Inicio</a></li>
+        <li><a href="/etiquetas.html">Etiquetas</a></li>
+        <li><a href="./css.html">CSS3</a></li>
+      </ul>
+    </nav>
+  </header>
+  <h2>Nivel 1: Semántica Estructural Alta (Definen significado específico)</h2>
+  <section>
+    <h3>Article</h3>
+    <p>Descripción: Contenido independiente y autónomo (artículo, publicación, entrada de blog).</p>
+  </section>
+
+  <section>
+    <h3>section</h3>
+    <p>Descripción: Sección temática de contenido, generalmente con encabezado.</p>
+  </section>
+
+  <section>
+    <h3>nav</h3>
+    <p>Descripción: Navegación principal del sitio (menús, enlaces principales).</p>
+  </section>
+
+  <section>
+    <h3>aside</h3>
+    <p>Descripción: Contenido relacionado indirectamente (sidebar, publicidad).</p>
+  </section>
+
+  <section>
+    <h3>header</h3>
+    <p>Descripción: Cabecera de sección o página (logotipo, menú principal).</p>
+  </section>
+
+  <section>
+    <h3>footer</h3>
+    <p>Descripción: Pie de página o sección (copyright, enlaces legales).</p>
+  </section>
+
+  <section>
+    <h3>main</h3>
+    <p>Descripción: Contenido principal único de la página (solo uno por página).</p>
+  </section>
+
+  <h2><strong>Nivel 2: Semántica de Contenido Media (Definen tipo de contenido)</strong></h2>
+
+  <section>
+    <h3>h1 a h6</h3>
+    <p>Descripción: Encabezados de secciones (jerarquía del 1 al 6).</p>
+  </section>
+
+  <section>
+    <h3>p</h3>
+    <p>Descripción: Párrafo de texto.</p>
+  </section>
+
+  <section>
+    <h3>blockquote</h3>
+    <p>Descripción: Cita extensa de otra fuente.</p>
+    <blockquote>
+      <p>Texto citado de otra fuente...</p>
+      <cite>Autor de la cita</cite>
+    </blockquote>
+  </section>
+
+  <section>
+    <h3>figure> y figcaption</h3>
+    <p>Descripción: Contenido independiente (imagen, gráfico) con leyenda.</p>
+    <figure>
+      <img src="imagen.jpg" alt="Descripción">
+      <figcaption>Leyenda de la imagen</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h3>time</h3>
+    <p>Descripción: Representa fecha u hora específica.</p>
+    <time datetime="2024-01-15">Ejemplo: 15 de enero de 2024</time>
+  </section>
+
+  <section>
+    <h3>address</h3>
+    <p>Descripción: Información de contacto.</p>
+    <address>
+      Ejemplo: Escrito por <a href="mailto:ejemplo@email.com">Juan Pérez</a>
+    </address>
+  </section>
+
+  <section>
+    <h3>mark</h3>
+    <p>Descripción: Texto resaltado o marcado.</p>
+    <p>Ejemplo: Texto normal con <mark>texto resaltado</mark> importante.</p>
+  </section>
+
+  <section>
+    <h3>cite</h3>
+    <p>Descripción: Título de una obra creativa.</p>
+    <p>Ejemplo: El libro <cite>Cien años de soledad</cite> es famoso.</p>
+  </section>
+
+  <h2>Nivel 3: Semántica Específica Media-Baja (Funcionalidad específica)</h2>
+
+  <section>
+    <h3>a</h3>
+    <p>Descripción: Enlace o hipervínculo.</p>
+    <a href="https://ejemplo.com">Visitar sitio</a>
+  </section>
+
+  <section>
+    <h3>ul>, ol, li</h3>
+    <p>Descripción: Listas no ordenadas, ordenadas y elementos de lista.</p>
+    <ul>
+      <li>Elemento 1</li>
+      <li>Elemento 2</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>dl, dt, dd</h3>
+    <p>Descripción: Lista de definiciones, término y descripción.</p>
+    <dl>
+      <dt>HTML</dt>
+      <dd>Lenguaje de marcado para páginas web</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h3>table, thead, tbody, tfoot, tr, th, td</h3>
+    <p>Descripción: Tabla con estructura semántica.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Edad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Ana</td>
+          <td>25</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h3>form, input, label, button, textarea, select</h3>
+    <p>Descripción: Formularios y controles de entrada.</p>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre">
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section>
+    <h3>video, audio, source</h3>
+    <p>Descripción: Elementos multimedia</p>
+    <video controls>
+      <source src="video.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <h2>Nivel 4: Semántica Genérica Baja (Sin significado específico)</h2>
+
+  <section>
+    <h3>div</h3>
+    <p>Descripción: Contenedor genérico sin significado semántico (usa para layout).</p>
+  </section>
+
+  <section>
+    <h3>span</h3>
+    <p>Descripción: Contenedor en línea genérico.</p>
+  </section>
+
+  <section>
+    <h3>b y i</h3>
+    <p>Descripción: Negrita y cursiva (estético, no semántico).</p>
+    <p>Ejemplo: Texto en <b>negrita</b> y <i>cursiva</i>.</p>
+  </section>
+
+  <section>
+    <h3>strong y em</h3>
+    <p>Descripción: Énfasis fuerte (importancia) y énfasis (énfasis semántico).</p>
+    <p>Ejemplo: <strong>Importante:</strong> Esto es <em>realmente</em> necesario.</p>
+  </section>
+
+  <section>
+    <h3>br</h3>
+    <p>Descripción: Salto de línea (estructural, no semántico).</p>
+    <p>Línea 1<br>Línea 2</p>
+  </section>
+
+  <section>
+    <h3>hr</h3>
+    <p>Descripción: Cambio temático (línea horizontal).</p>
+    <p>Fin de sección</p>
+    <hr>
+    <p>Nueva sección</p>
+  </section>
+
+  <h2>Nivel 5: Metadatos y Otros (Sin contenido visible)</h2>
+
+  <section>
+    <h3>title, meta, link, style, script</h3>
+    <p>Descripción: Metadatos, enlaces a recursos, estilos y scripts.</p>
+  </section>
+
+  <section>
+    <p>Jerarquía de Semántica (Resumen):
+      Alta semántica: article, section, nav, aside, header, footer, main
+      Semántica de contenido: h1-h6, p, blockquote, figure, time
+      Semántica funcional: a, ul/ol, table, form
+      Semántica genérica: div, span, strong, em
+      Poca/ninguna semántica: b, i, br, hr
+      Metadatos: Elementos en head
+      Regla general: Siempre que sea posible, usa elementos semánticos apropiados en lugar de "div" o 2span" genéricos. Esto mejora la accesibilidad, SEO y mantenibilidad del código.
+    </p>
+  </section>
+</body>
+
+</html>
